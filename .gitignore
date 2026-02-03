@@ -8,7 +8,7 @@ __pycache__/
 .DS_Store
 Thumbs.db
 config.json
-data\exports\*
-data\aggregate\*
-!data\exports\README.md
-!data\aggregate\README.md
+data/exports/*
+data/aggregate/*
+!data/exports/README.md
+!data/aggregate/README.md
