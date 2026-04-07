@@ -10,5 +10,6 @@ Thumbs.db
 config.json
 data/exports/*
 data/aggregate/*
+data/filtered/*
 !data/exports/README.md
 !data/aggregate/README.md
